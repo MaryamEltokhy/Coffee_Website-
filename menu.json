@@ -1,0 +1,8 @@
+[
+    { "name": "Hot Beverages", "price": 45, "image": "images/hot-beverages.png" },
+    { "name": "Cold Beverages", "price": 55, "image": "images/cold-beverages.png" },
+    { "name": "Refreshment", "price": 40, "image": "images/refreshment.png" },
+    { "name": "Special Combos", "price": 120, "image": "images/special-combo.png" },
+    { "name": "Dessert", "price": 65, "image": "images/desserts.png" },
+    { "name": "Burger & Fries", "price": 95, "image": "images/burger-frenchfries.png" }
+]
